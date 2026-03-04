@@ -1,0 +1,22 @@
+.extrea{
+    background-color: blue;
+    color: antiquewhite;
+    text-align: center;
+    width: 50%;
+}
+
+.pera{
+    border: 2px solid red;
+    border-radius: 8px;
+    width: 50%;
+    text-align: center;
+}
+.img{
+    width: 50%;
+}
+
+.image{
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 5px 5px 8px rgb(102, 101, 101);
+}
